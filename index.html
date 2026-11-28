@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mariama Saoudatou Sow – Data science et IA</title>
+<meta name="description" content="Portfolio de Mariama Saoudatou Sow, étudiante en Master 2 IA, Sciences des Données et Santé, à la recherche d’une alternance de 12 mois à partir de septembre 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F7F7; --ink:#14232B; --muted:#55666E; --line:#D3DDDF;
+  --accent:#2B50E0; --teal:#0E8F80; --surface:#FFFFFF;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0F1A20; --ink:#E8EEF0; --muted:#9DB0B8; --line:#26373F;
+    --accent:#86A0FF; --teal:#3CC6B4; --surface:#15242C;
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:1.0625rem;line-height:1.6}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+.wrap{max-width:60rem;margin:0 auto;padding:0 1.25rem}
+
+.hero{padding:4.5rem 0 3.5rem;display:grid;gap:2.5rem;align-items:center}
+@media (min-width:820px){.hero{grid-template-columns:1.1fr 1fr}}
+h1{font-size:clamp(2.5rem,7vw,4.25rem);line-height:1.02;letter-spacing:-.03em;font-weight:800;margin:0 0 1rem}
+.role{font-size:1.25rem;font-weight:600;margin:0 0 .5rem}
+.lead{color:var(--muted);max-width:34rem;margin:0 0 1.5rem}
+.links{display:flex;flex-wrap:wrap;gap:.75rem}
+.links a{display:inline-block;padding:.55rem 1rem;border:1.5px solid var(--ink);border-radius:999px;color:var(--ink);text-decoration:none;font-weight:600}
+.links a.primary{background:var(--ink);color:var(--bg)}
+.links a:hover{border-color:var(--accent)}
+.links a.primary:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+
+.chart{width:100%;height:auto;display:block}
+.chart .grid{stroke:var(--line);stroke-width:1}
+.chart .actual{fill:none;stroke:var(--ink);stroke-width:2.5;stroke-linejoin:round}
+.chart .pred{fill:none;stroke:var(--teal);stroke-width:2.5;stroke-dasharray:6 6;stroke-linejoin:round}
+.chart .cut{stroke:var(--accent);stroke-width:1.5}
+.chart text{fill:var(--muted);font-size:12px;font-family:inherit}
+.chart .actual{stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 1.8s ease-out .2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.chart .actual{animation:none;stroke-dashoffset:0}html{scroll-behavior:auto}}
+
+section{padding:3rem 0;border-top:1px solid var(--line)}
+h2{font-size:1.75rem;letter-spacing:-.02em;margin:0 0 1.75rem}
+.proj{display:grid;gap:.5rem 2rem;padding:1.5rem 0;border-bottom:1px solid var(--line)}
+.proj:last-child{border-bottom:0}
+@media (min-width:720px){.proj{grid-template-columns:12rem 1fr}}
+.meta{color:var(--muted);font-size:.95rem}
+.proj h3{font-size:1.2rem;margin:0 0 .35rem}
+.proj p{margin:0 0 .75rem;max-width:42rem}
+.status{display:inline-flex;align-items:center;gap:.4rem;font-weight:600;font-size:.9rem;margin-top:.35rem}
+.status::before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:var(--muted)}
+.status.live::before{background:var(--teal)}
+.status.next::before{background:transparent;border:2px solid var(--accent)}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;margin:0;padding:0}
+.tags li{font-size:.85rem;padding:.15rem .6rem;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+
+.skills{display:grid;gap:1.5rem}
+@media (min-width:720px){.skills{grid-template-columns:repeat(3,1fr)}}
+.skills h3{font-size:1rem;margin:0 0 .5rem;color:var(--muted);font-weight:600}
+.skills p{margin:0}
+.contact p{margin:0 0 .5rem}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<header class="hero">
+  <div>
+    <h1>Mariama Saoudatou Sow</h1>
+    <p class="role">Data science et intelligence artificielle</p>
+    <p class="lead">Étudiante en Master 2 IA, Sciences des Données et Santé à l’Université de Caen Normandie. Je recherche une alternance de 12 mois à partir de septembre 2027, en Île-de-France ou en Normandie.</p>
+    <div class="links">
+      <a class="primary" href="#projets">Voir mes projets</a>
+      <a href="https://github.com/SOW19">GitHub</a>
+      <a href="https://linkedin.com/in/mariama-saoudatou-sow">LinkedIn</a>
+    </div>
+  </div>
+  <svg class="chart" id="chart" viewBox="0 0 520 240" role="img" aria-label="Courbe de valeurs réelles suivie d’une courbe de prévision en pointillés"></svg>
+</header>
+
+<section id="projets">
+  <h2>Projets</h2>
+
+  <article class="proj">
+    <div class="meta">En cours<br><span class="status live">Projet personnel</span></div>
+    <div>
+      <h3>Prévision de la consommation électrique</h3>
+      <p>Prévoir la consommation nationale d’électricité à partir de données ouvertes. Comparaison d’une baseline simple et d’un modèle de machine learning, avec validation temporelle.</p>
+      <ul class="tags"><li>Python</li><li>pandas</li><li>SQL</li><li>scikit-learn</li></ul>
+      <!-- Remplace # par le lien du dépôt GitHub quand il existe -->
+      <p style="margin-top:.75rem"><a href="#">Voir le dépôt</a></p>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div class="meta">Avril 2026 – présent<br>Inria, Université Paris-Saclay</div>
+    <div>
+      <h3>Rashomon Effect pour la prévention des blessures sportives</h3>
+      <p>Étude d’ensembles de modèles quasi-optimaux (Rashomon set) pour la prédiction de blessures, dans un cadre interprétable. Revue de littérature et exploration avec TreeFARMS.</p>
+      <ul class="tags"><li>Machine learning interprétable</li><li>TreeFARMS</li><li>Recherche</li></ul>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div class="meta">2025<br>Centre Baclesse</div>
+    <div>
+      <h3>Modélisation prédictive en oncologie</h3>
+      <p>Analyse de l’impact des données manquantes sur la base PIOTOX : identification des mécanismes de perte (MCAR, MAR, MNAR) et benchmark de stratégies d’imputation (MICE, modèles bayésiens).</p>
+      <ul class="tags"><li>Données manquantes</li><li>Imputation</li><li>Statistiques</li></ul>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div class="meta">2025<br>Centre Baclesse</div>
+    <div>
+      <h3>Extraction de données cliniques avec RAG</h3>
+      <p>Architecture RAG pour traiter des dossiers non structurés et automatiser l’extraction de données de staging du cancer.</p>
+      <ul class="tags"><li>NLP</li><li>LLM</li><li>RAG</li></ul>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div class="meta">À venir<br><span class="status next">Prochain projet</span></div>
+    <div>
+      <h3>Assistant RAG sur documents publics</h3>
+      <p>Version publique et évaluée d’un système RAG, exposée par une API.</p>
+      <ul class="tags"><li>RAG</li><li>FastAPI</li><li>Docker</li></ul>
+    </div>
+  </article>
+</section>
+
+<section id="competences">
+  <h2>Compétences</h2>
+  <div class="skills">
+    <div><h3>IA et data science</h3><p>Machine learning, deep learning (PyTorch), NLP, LLM, RAG</p></div>
+    <div><h3>Programmation</h3><p>Python (scikit-learn, pandas), Java, Shell/Linux, SQL</p></div>
+    <div><h3>Outils</h3><p>Git et GitHub, Docker, React.js, Node.js, LaTeX</p></div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p><a href="mailto:sowsaoudatou00@gmail.com">sowsaoudatou00@gmail.com</a></p>
+  <p><a href="https://linkedin.com/in/mariama-saoudatou-sow">LinkedIn</a> · <a href="https://github.com/SOW19">GitHub</a></p>
+</section>
+
+</main>
+<footer><div class="wrap">Mariama Saoudatou Sow</div></footer>
+
+<script>
+(function(){
+  var svg=document.getElementById("chart"),ns="http://www.w3.org/2000/svg",W=520,H=240,n=26,cut=18;
+  function el(t,a){var e=document.createElementNS(ns,t);for(var k in a)e.setAttribute(k,a[k]);return e}
+  function base(i){return 120+34*Math.sin(i*0.9)+14*Math.sin(i*0.23)}
+  var x=function(i){return 10+i*(W-20)/(n-1)};
+  for(var g=0;g<4;g++){svg.appendChild(el("line",{"class":"grid",x1:10,x2:W-10,y1:40+g*50,y2:40+g*50}))}
+  var act=[],pred=[];
+  for(var i=0;i<n;i++){
+    var real=base(i)+6*Math.sin(i*2.7);
+    if(i<=cut)act.push(x(i).toFixed(1)+","+real.toFixed(1));
+    if(i>=cut)pred.push(x(i).toFixed(1)+","+(base(i)+3).toFixed(1));
+  }
+  svg.appendChild(el("line",{"class":"cut",x1:x(cut),x2:x(cut),y1:20,y2:200}));
+  svg.appendChild(el("polyline",{"class":"actual",points:act.join(" ")}));
+  svg.appendChild(el("polyline",{"class":"pred",points:pred.join(" ")}));
+  var t1=el("text",{x:x(cut)-8,y:216,"text-anchor":"end"});t1.textContent="Valeurs réelles";
+  var t2=el("text",{x:x(cut)+8,y:216});t2.textContent="Prévision";
+  svg.appendChild(t1);svg.appendChild(t2);
+})();
+</script>
+</body>
+</html>
